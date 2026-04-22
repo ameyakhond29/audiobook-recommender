@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+google-generativeai
+streamlit
+pandas
+numpy
+python-dotenv
+scikit-learn
